@@ -1,0 +1,108 @@
+{
+  "subject": "social_science",
+  "class": "X",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Power Sharing",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "AARAMBH BATCH Social Science - 1st Class FREE | Power Sharing- Lecture 1 | Class 10th",
+          "play": "https://www.youtube.com/watch?v=YyLWS_yIoms",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6750763b07e29_Power_Sharing.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Power Sharing - Lecture 2",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4251449/1733760365_9732938186840908/sunny/1733754877833_492530338832128600_video_VOD240p30.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6750763b07e29_Power_Sharing.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Power Sharing Lecture - 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4251354/173374969189251097666/index_5.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6750763b07e29_Power_Sharing.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Power Sharing Lecture - 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4252320/173383668270021097666/index_5.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6750763b07e29_Power_Sharing.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Resources and Development",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Resources and Development - 1",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4251457/1733755752_6661695992518788/13027202240p30.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6755469f3787a_GeographyResources_and_development.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Resources and Development - 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4254617/173401145393021097666/index_5.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6755469f3787a_GeographyResources_and_development.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Resources and Development - 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4257475/173435570624611097666/173435570624611097666_1097666.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6755469f3787a_GeographyResources_and_development.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Resources and Development - 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4261757/173444257421308296383/173444257421308296383_8296383.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6755469f3787a_GeographyResources_and_development.pdf"
+        },
+        {
+          "id": "lec5",
+          "title": "Resources and Development - 5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4262546/173452946639681097666/index_5.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6755469f3787a_GeographyResources_and_development.pdf"
+        },
+        {
+          "id": "lec6",
+          "title": "Resources and Development - 6",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4263583/173461636536221097666/index_5.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6755469f3787a_GeographyResources_and_development.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "The Rise of Nationalism in Europe",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "The Rise Of Nationalism In Europe - 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267208/173504796633348296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/849105351685101700.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "The Rise Of Nationalism In Europe - 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267887/173513405978101097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/849105351685101700.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "The Rise Of Nationalism In Europe - 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4268740/173522019765341097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/849105351685101700.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "The Rise Of Nationalism In Europe - 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4269522/173530593670251097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/849105351685101700.pdf"
+        }
+      ]
+    }
+  ]
+}
