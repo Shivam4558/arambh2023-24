@@ -1,0 +1,246 @@
+{
+  "subject": "science",
+  "class": "X",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Introduction and Basics",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Introduction Videos",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4253595/1733950024_2453322930253138/sunny/1733924797386_831451836467571200_video_VOD240p30.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec2",
+          "title": "AARAMBH BATCH Science - 1st Class FREE | Basics of Chemistry | Class 10th",
+          "play": "https://www.youtube.com/watch?v=NUF159lXOBw",
+          "notes": ""
+        },
+        {
+          "id": "lec3",
+          "title": "Basics of physics Class 10th",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4251456/1733755749_6573603194055109/13027201240p30.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec4",
+          "title": "Basics of Biology",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4251483/173376362999381815381/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Chemical Reactions and Equations",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Chemical reactions and equations Lecture - 1",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4253595/1733950024_2453322930253138/sunny/1733924797386_831451836467571200_video_VOD240p30.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/6752f6ca57ca7_Chemical_Reaction_and_Equations_1_compressed.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Chemical Reactions and Equations Lec-2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4253634/173393608025118296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/816747585997635700.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Chemical Reactions and Equations Lec - 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4254694/173402301054458296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec4",
+          "title": "ACP solve + Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4255487/173410951379678296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Chemical reactions and equations L5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4262636/173454164634708296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec6",
+          "title": "Chemical reactions and equations L6",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4263665/173462783779448296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec7",
+          "title": "Chemical reactions and equations L7",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4265525/173479976755458296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec8",
+          "title": "ACP solve + complete Reaction revision",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267956/173514588477748296383/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Life Processes",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Life Processes Lecture 1",
+          "play": "https://www.youtube.com/live/3nnzRQEzIPM?si=RGeR2BuSULXKQO-D",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/674ddba4f3662_Life_process_abhay_compressed.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Life process LEC -2",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4251456/1733755749_6573603194055109/13027201240p30.m3u8",
+          "notes": "https://sina2s3.appextech.net/eaf754c93c304f27bd6a7931d6ef358a:nexttopper/class-attachment/67516c41e6867_Life_processes_compressed.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Life process LEC -3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4268799/173523205288808296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec4",
+          "title": "Doubt Sessions + Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4270256/173549276764798296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Life Processes LEC-5",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4196891/1729538283_3195946418778833/sunny/1729523868341_366469602843364350_video_VOD.m3u8?start=1715083200&end=1715088600",
+          "notes": ""
+        },
+        {
+          "id": "lec6",
+          "title": "Life Processes lecture 6",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4270881/173557927351208296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec7",
+          "title": "Life Processes lecture 7",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4271516/173565281077511097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec8",
+          "title": "Complete NCERT Activity ( Life Processes)",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4272066/173575152550008296383/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "Light",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Light Lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4254694/173402301054458296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/762278810243444600.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Light Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4255487/173410951379678296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/698430910684664200.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Light lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4262636/173454164634708296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec4",
+          "title": "Light lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4263665/173462783779448296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Light Lec-5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4265525/173479976755458296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec6",
+          "title": "ACP Solve +Light Lec-6",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267956/173514588477748296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec7",
+          "title": "Light Lecture 7",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4268799/173523205288808296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec8",
+          "title": "Light Lec- 8",
+          "play": "https://d3cx6qbbd4cbso.cloudfront.net/file_library/videos/vod_non_drm_ios/4052824/1717011532_4288125961993302/770667220256039400.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "Acid, Base and Salts",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Acid , Base and Salts lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4262636/173454164634708296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/784441458869695200.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Acid , Base and Salts lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4270256/173549276764798296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec3",
+          "title": "Acid , Base and Salts lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4270881/173557927351208296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec4",
+          "title": "Acid , Base and Salts lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4271516/173565281077511097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Acid , Base and Salts lecture 5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4272066/173575152550008296383/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "Doubt Solving Sessions",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Science doubt class (Extra class )",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4274297/173609567488868296383/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
