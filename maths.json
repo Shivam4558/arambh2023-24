@@ -1,0 +1,252 @@
+{
+  "subject": "mathematics",
+  "class": "X",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Real Numbers",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Real Numbers - Lecture 1 (FREE Class)",
+          "play": "https://www.youtube.com/live/NRC-wPWLBlE?si=NARMsCHU3nX2oy4T",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/889895775705671700.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Real Numbers | Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4251483/173376362999381815381/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/889895775705671700.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Real Numbers | Lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4252416/173384903812598296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/889895775705671700.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Polynomials",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Polynomials | Lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4256065/173418347822961097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/584289696854248600.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Polynomials | Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4261095/173436845496528296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/584289696854248600.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Polynomials | Lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4264780/173470208639291097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/584289696854248600.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Polynomials | Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4265471/173478728962341097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/584289696854248600.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Pair of Linear Equations in Two Variables",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Pair Of Linear Eq in 2 Variables | Lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267283/173505946379421097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/522721703897091600.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Pair Of Linear Eq in 2 Variables | Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4269522/173530593670251097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/522721703897091600.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Pair Of Linear Eq in 2 Variables | Lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4271555/173566254832118296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/522721703897091600.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Pair Of Linear Eq in 2 Variables | Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4273558/173591079538391097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/522721703897091600.pdf"
+        },
+        {
+          "id": "lec5",
+          "title": "Pair Of Linear Eq in 2 Variables | Lecture 5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4274011/173599655466951097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/522721703897091600.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "Quadratic Equations",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Quadratic Equations | Lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4275218/173618267231918296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/559155855708955400.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Quadratic Equations | Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4276282/173626901232738296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/561709171043682300.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Quadratic Equations | Lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4278934/173651542956061097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/561709171043682300.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Quadratic Equations | Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4281322/173687534281188296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/561709171043682300.pdf"
+        },
+        {
+          "id": "lec5",
+          "title": "Quadratic Equations | Lecture 5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4282142/173696092067378296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/561709171043682300.pdf"
+        },
+        {
+          "id": "lec6",
+          "title": "Quadratic Equation Lec-6",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4283192/173704645359348296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/561709171043682300.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "Triangles",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Triangles | Lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4284288/173712790984178296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/62149823671252080.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Triangles | Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4286104/173739037329958296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/58122284354803080.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Triangles | Lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4279689/173660100838151097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/653437686809603200.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Triangles | Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4255377/173409684958091097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Triangles | Lecture 5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4270881/173557927351208296383/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec6",
+          "title": "Triangles | Lecture 6",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267208/173504796633348296383/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "Trigonometry",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "Trigonometry | Lecture 1",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4268740/173522019765341097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/343431223725968060.pdf"
+        },
+        {
+          "id": "lec2",
+          "title": "Trigonometry | Lecture 2",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267887/173513405978101097666/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/48117576918428700.pdf"
+        },
+        {
+          "id": "lec3",
+          "title": "Trigonometry | Lecture 3",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267208/173504796633348296383/index_5.m3u8",
+          "notes": "https://dxixtlyravvxx.cloudfront.net/540admin_v1/file_manager/pdf/673871983501041200.pdf"
+        },
+        {
+          "id": "lec4",
+          "title": "Trigonometry | Lecture 4",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4268740/173522019765341097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Trigonometry | Lecture 5",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4267887/173513405978101097666/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "title": "Doubt Solving Classes",
+      "videos": [
+        {
+          "id": "lec1",
+          "title": "DPP Solving and Doubt Class",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4255377/173409684958091097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec2",
+          "title": "DPP Solving cum Doubt Class",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4266460/173497383884211097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec3",
+          "title": "DPP Solving cum Doubt Class",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4274270/173608092211731097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec4",
+          "title": "DPP Solving cum Doubt Class",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4279689/173660100838151097666/index_5.m3u8",
+          "notes": ""
+        },
+        {
+          "id": "lec5",
+          "title": "Doubt Class",
+          "play": "https://d1qcficr3lu37x.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4253520/173392314165591097666/index_5.m3u8",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
